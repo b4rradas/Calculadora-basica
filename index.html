@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧮Calculadora Basica</h1>
+
+        <label for="numero1">Adicione o Primeiro numero: </label>
+        <input type="number" id="numero1">
+
+        <label for="numero2">Adicione o Segundo numero: </label>
+        <input type="number" id="numero2">
+
+        <div class="operacoes">
+            <button onclick="calcular('+')">+<br>Somar</button>
+            <button onclick="calcular('-')">-<br>Subtrair</button>
+            <button onclick="calcular('*')">x<br>Multiplicar</button>
+            <button onclick="calcular('/')">&divide;<br>Dividir</button>
+        </div>
+
+        <button class="limpar" onclick="limparTudo()">🗑️ Limpar Tudo</button>
+
+        <div class="resultado">
+            <strong>Resultado: </strong> <span id="resultado">0</span>
+        </div>
+
+        <div class="historico">
+            <h3>📝 Histórico de Cálculos</h3>
+            <ul id="historico"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
